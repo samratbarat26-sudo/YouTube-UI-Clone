@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube UI - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <div class="brand">
+      <button class="icon-btn" id="menuBtn"><img src="assets/icons/menu.png" alt="Menu"></button>
+      <a href="index.html" class="logo-wrap"><img src="assets/icons/yt.webp" alt="YouTube"><span>YouTube</span><sup>IN</sup></a>
+    </div>
+    <form class="search-bar" id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search" autocomplete="off">
+      <button type="submit"><img src="assets/icons/search.png" alt="Search"></button>
+      <button type="button" class="mic"><img src="assets/icons/mic.png" alt="Voice search"></button>
+    </form>
+    <div class="actions">
+      <button class="create-btn" id="createBtn"><img src="assets/icons/add.png" alt="Create">Create</button>
+      <button class="icon-btn"><img src="assets/icons/notifications.png" alt="Notifications"></button>
+      <a href="pages/you.html"><img src="assets/icons/account.png" alt="Account" class="avatar"></a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="nav-link active" href="index.html"><img src="assets/icons/home.png" alt="">Home</a>
+      <a class="nav-link " href="pages/shorts.html"><img src="assets/icons/short.png" alt="">Shorts</a>
+      <a class="nav-link " href="pages/subscriptions.html"><img src="assets/icons/sub.png" alt="">Subscriptions</a>
+      <a class="nav-link " href="pages/you.html"><img src="assets/icons/a.png" alt="">You</a>
+    </aside>
+    <main class="content">
+      <section class="chips" id="chips"></section>
+      <section class="video-grid" id="videoGrid"></section>
+      <p class="empty" id="emptyState">No videos found.</p>
+    </main>
+  </div>
+
+  <div class="modal" id="createModal">
+    <div class="modal-card">
+      <button class="close" id="closeModal">×</button>
+      <h2>Create</h2>
+      <p>This is a UI demo. You can connect real upload features later with backend code.</p>
+      <button class="primary">Upload Video</button>
+      <button class="secondary">Go Live</button>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
